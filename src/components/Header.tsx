@@ -11,7 +11,7 @@ export function Header() {
         <div className="flex items-center justify-between">
           <div className="flex items-center space-x-2">
             <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
-              <span className="text-white font-bold">FW</span>
+              <span className="text-white font-bold">H&K</span>
             </div>
             <span className="text-xl font-semibold text-gray-900">Heath & Keane</span>
           </div>

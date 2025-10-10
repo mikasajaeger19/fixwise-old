@@ -40,7 +40,7 @@ export function Benefits() {
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
           <h2 className="text-3xl lg:text-4xl mb-4 text-gray-900">
-            Why Choose FixWise
+            Why Choose Heath & Keane
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
             We don't just connect you with suppliers – we become your strategic partner 

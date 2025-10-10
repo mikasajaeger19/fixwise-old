@@ -90,7 +90,7 @@ export function Contact() {
                   <Mail className="w-5 h-5 text-primary" />
                   <div>
                     <div className="font-medium text-gray-900">Email</div>
-                    <div className="text-sm text-gray-600">hello@fixwise.com</div>
+                    <div className="text-sm text-gray-600">Contact@heathandkeane.com</div>
                   </div>
                 </CardContent>
               </Card>
@@ -110,7 +110,7 @@ export function Contact() {
                   <MapPin className="w-5 h-5 text-primary" />
                   <div>
                     <div className="font-medium text-gray-900">Location</div>
-                    <div className="text-sm text-gray-600">Kerala, India</div>
+                    <div className="text-sm text-gray-600">Dubai, UAE</div>
                   </div>
                 </CardContent>
               </Card>

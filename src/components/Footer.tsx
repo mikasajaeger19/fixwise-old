@@ -11,9 +11,9 @@ export function Footer() {
           <div>
             <div className="flex items-center space-x-2 mb-4">
               <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
-                <span className="text-white font-bold">FW</span>
+                <span className="text-white font-bold">H&K</span>
               </div>
-              <span className="text-xl font-semibold">FixWise</span>
+              <span className="text-xl font-semibold">Heath & Keane</span>
             </div>
             <p className="text-gray-400 mb-4">
               Your trusted partner in global product sourcing. Connecting businesses 
@@ -62,7 +62,7 @@ export function Footer() {
             <div className="space-y-3 text-gray-400">
               <div className="flex items-center space-x-2">
                 <Mail className="w-4 h-4" />
-                <span>hello@fixwise.com</span>
+                <span>Contact@heathandkeane.com</span>
               </div>
               <div className="flex items-center space-x-2">
                 <Phone className="w-4 h-4" />
@@ -70,7 +70,7 @@ export function Footer() {
               </div>
               <div className="flex items-center space-x-2">
                 <MapPin className="w-4 h-4" />
-                <span>Kerala, India</span>
+                <span>Dubai, UAE</span>
               </div>
             </div>
             
