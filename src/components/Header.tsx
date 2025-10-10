@@ -13,7 +13,7 @@ export function Header() {
             <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
               <span className="text-white font-bold">FW</span>
             </div>
-            <span className="text-xl font-semibold text-gray-900">FixWise</span>
+            <span className="text-xl font-semibold text-gray-900">Heath & Keane</span>
           </div>
 
           {/* Desktop Navigation */}
