@@ -100,7 +100,7 @@ export function Contact() {
                   <Phone className="w-5 h-5 text-primary" />
                   <div>
                     <div className="font-medium text-gray-900">Phone</div>
-                    <div className="text-sm text-gray-600">903-779-8032</div>
+                    <div className="text-sm text-gray-600">9995050032</div>
                   </div>
                 </CardContent>
               </Card>
